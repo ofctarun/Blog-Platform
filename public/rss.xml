@@ -4,9 +4,9 @@
         <description><![CDATA[A high-performance blog platform built with Next.js.]]></description>
         <link>https://example.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 30 Jan 2026 18:14:35 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 30 Jan 2026 18:34:17 GMT</lastBuildDate>
         <atom:link href="https://example.com/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 30 Jan 2026 18:14:35 GMT</pubDate>
+        <pubDate>Fri, 30 Jan 2026 18:34:17 GMT</pubDate>
         <copyright><![CDATA[All rights reserved 2026, DevBlog]]></copyright>
         <language><![CDATA[en]]></language>
         <item>
@@ -24,6 +24,54 @@
             <guid isPermaLink="true">https://example.com/posts/nextjs-guide</guid>
             <dc:creator><![CDATA[Alice Smith]]></dc:creator>
             <pubDate>Fri, 27 Oct 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 1]]></title>
+            <description><![CDATA[Pagination test post 1.]]></description>
+            <link>https://example.com/posts/post-1</link>
+            <guid isPermaLink="true">https://example.com/posts/post-1</guid>
+            <dc:creator><![CDATA[Test Bot]]></dc:creator>
+            <pubDate>Sun, 01 Jan 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 2]]></title>
+            <description><![CDATA[Pagination test post 2.]]></description>
+            <link>https://example.com/posts/post-2</link>
+            <guid isPermaLink="true">https://example.com/posts/post-2</guid>
+            <dc:creator><![CDATA[Test Bot]]></dc:creator>
+            <pubDate>Mon, 02 Jan 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 3]]></title>
+            <description><![CDATA[Pagination test post 3.]]></description>
+            <link>https://example.com/posts/post-3</link>
+            <guid isPermaLink="true">https://example.com/posts/post-3</guid>
+            <dc:creator><![CDATA[Test Bot]]></dc:creator>
+            <pubDate>Tue, 03 Jan 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 4]]></title>
+            <description><![CDATA[Pagination test post 4.]]></description>
+            <link>https://example.com/posts/post-4</link>
+            <guid isPermaLink="true">https://example.com/posts/post-4</guid>
+            <dc:creator><![CDATA[Test Bot]]></dc:creator>
+            <pubDate>Wed, 04 Jan 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 5]]></title>
+            <description><![CDATA[Pagination test post 5.]]></description>
+            <link>https://example.com/posts/post-5</link>
+            <guid isPermaLink="true">https://example.com/posts/post-5</guid>
+            <dc:creator><![CDATA[Test Bot]]></dc:creator>
+            <pubDate>Thu, 05 Jan 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 6]]></title>
+            <description><![CDATA[Pagination test post 6.]]></description>
+            <link>https://example.com/posts/post-6</link>
+            <guid isPermaLink="true">https://example.com/posts/post-6</guid>
+            <dc:creator><![CDATA[Test Bot]]></dc:creator>
+            <pubDate>Fri, 06 Jan 2023 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[SEO Best Practices]]></title>
