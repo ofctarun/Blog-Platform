@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title><![CDATA[DevBlog - Next.js Blog Platform]]></title>
+        <description><![CDATA[A high-performance blog platform built with Next.js.]]></description>
+        <link>https://example.com</link>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Fri, 30 Jan 2026 18:14:35 GMT</lastBuildDate>
+        <atom:link href="https://example.com/rss.xml" rel="self" type="application/rss+xml"/>
+        <pubDate>Fri, 30 Jan 2026 18:14:35 GMT</pubDate>
+        <copyright><![CDATA[All rights reserved 2026, DevBlog]]></copyright>
+        <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Mastering Docker]]></title>
+            <description><![CDATA[How to containerize your applications.]]></description>
+            <link>https://example.com/posts/mastering-docker</link>
+            <guid isPermaLink="true">https://example.com/posts/mastering-docker</guid>
+            <dc:creator><![CDATA[Bob Jones]]></dc:creator>
+            <pubDate>Sat, 28 Oct 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Understanding Next.js]]></title>
+            <description><![CDATA[A deep dive into Next.js features.]]></description>
+            <link>https://example.com/posts/nextjs-guide</link>
+            <guid isPermaLink="true">https://example.com/posts/nextjs-guide</guid>
+            <dc:creator><![CDATA[Alice Smith]]></dc:creator>
+            <pubDate>Fri, 27 Oct 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[SEO Best Practices]]></title>
+            <description><![CDATA[Optimize your site for search engines.]]></description>
+            <link>https://example.com/posts/seo-guide</link>
+            <guid isPermaLink="true">https://example.com/posts/seo-guide</guid>
+            <dc:creator><![CDATA[Dana White]]></dc:creator>
+            <pubDate>Mon, 30 Oct 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Tailwind CSS Tips]]></title>
+            <description><![CDATA[Style your app faster with Tailwind.]]></description>
+            <link>https://example.com/posts/tailwind-tips</link>
+            <guid isPermaLink="true">https://example.com/posts/tailwind-tips</guid>
+            <dc:creator><![CDATA[Charlie Brown]]></dc:creator>
+            <pubDate>Sun, 29 Oct 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Future of Web Dev]]></title>
+            <description><![CDATA[What to expect in the coming years.]]></description>
+            <link>https://example.com/posts/web-dev-future</link>
+            <guid isPermaLink="true">https://example.com/posts/web-dev-future</guid>
+            <dc:creator><![CDATA[Eve Black]]></dc:creator>
+            <pubDate>Tue, 31 Oct 2023 00:00:00 GMT</pubDate>
+        </item>
+    </channel>
+</rss>
